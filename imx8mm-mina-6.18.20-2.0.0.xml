@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<manifest>
+  <include name="imx8mm-mina-6.18.20-2.0.0-common.xml" />
+  <remote name="egf" fetch="https://github.com/elettronicagf" />
+  <project name="meta-egf-bsp-imx" path="sources/meta-egf" remote="egf" revision="refs/heads/imx8mm-mina-wrynose">
+    <linkfile src="tools/egf-setup-release.sh" dest="egf-setup-release.sh" />
+    <linkfile src="tools/setup-environment" dest="setup-environment" />
+  </project>
+</manifest>
